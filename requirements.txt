@@ -1,0 +1,34 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+
+# Mistral AI integration
+langchain-mistralai
+mistralai
+
+# Multi-agent / orchestration (ReAct, graphs)
+langgraph
+
+# Tools
+tavily-python
+
+# Web scraping
+beautifulsoup4
+lxml
+
+# HTTP requests
+requests
+httpx
+
+# Environment variables
+python-dotenv
+
+# Data validation
+pydantic
+
+# Useful utilities
+typing-extensions
+
+# UI
+streamlit
